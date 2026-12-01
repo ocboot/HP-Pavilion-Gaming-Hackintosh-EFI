@@ -1,0 +1,30 @@
+{
+  "repo": "HP-Pavilion-Gaming-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "HP Pavilion Gaming",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Pavilion Gaming (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "hp",
+    "pavilion",
+    "gaming"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/HP/HP Pavilion Gaming/HP Pavilion Gaming Desktop TG01-0xxx",
+      "slug": "hp-pavilion-tg01-efi",
+      "title_en": "HP Pavilion TG01",
+      "folder": "HP-Pavilion-TG01",
+      "version": "1.0.8"
+    }
+  ]
+}
