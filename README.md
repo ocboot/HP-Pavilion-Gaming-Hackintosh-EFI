@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **HP Pavilion TG01** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Gaming-Hackintosh-EFI/releases/download/latest/HP-Pavilion-TG01-EFI.7z) · [Details](https://ocboot.com/hp-pavilion-tg01-efi/)
+- **HP Pavilion TG01** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Gaming-Hackintosh-EFI/releases/download/latest/HP-Pavilion-TG01-EFI.7z) · [Details](https://ocboot.com/hp-pavilion-tg01-hackintosh-efi/)
 
 ## Installation Guide
 
