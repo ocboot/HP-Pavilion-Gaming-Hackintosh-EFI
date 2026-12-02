@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Desktop",
   "display_name": "HP Pavilion Gaming",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Pavilion Gaming (1 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for HP Pavilion Gaming Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
